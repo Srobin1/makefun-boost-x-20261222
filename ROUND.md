@@ -45,3 +45,5 @@ repair a rejected check before the next slot.
 Post 1 is the AI Trainer quote. The remaining three follow hourly, and the
 evening brings a provisional rank check, with the final result and any
 prize claim handled the next morning.
+
+Post 1 went live at 06:08 on 23 December and its CheoX request is filed, so the entry now goes in with one post and grows hourly from there.
